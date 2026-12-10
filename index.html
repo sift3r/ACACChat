@@ -95,7 +95,19 @@
     </footer>
 
     <!-- Put Chat Widget 1 Line Below -->
-    
+    <script type="text/javascript">
+  (function(w, d, x, id){
+    s=d.createElement('script');
+    s.src='https://acastudent04dec26.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+    s.async=1;
+    s.id=id;
+    d.getElementsByTagName('head')[0].appendChild(s);
+    w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+  })(window, document, 'amazon_connect', '21641cc0-f009-429a-b89a-07cad6b9af43');
+  amazon_connect('styles', { iconType: 'CHAT', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456'} });
+  amazon_connect('snippetId', 'QVFJREFIaEpHUU50VXhqTTNoaVBSbzVPOVREOVh3LzI2M0R2QkptVytHQzNnclVnblFGeHdaL1RmbTRXYlYyckROSC93NnJxQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNS2Ixcks0RHBUbG02aVJoU0FnRVFnQ3NQbFhvNVR3c2doZmNIcjQ0TndxdE1iQ0JJTEFSWStvTkhVZkNVS256alViK2VtVi9kUkp3cnFoaC86OkNaZytIMUlhbnB6aTJtMDk2cFNUcXJBU1JRY1B0dUlEVEJsN05JSFJBUUc0Wks3dmVjZ3BlTkNOam5MZ29DV1JRK3h2Znl3Vzdqd0UzNkNtR1I4TW0rZWpGeW1MNTdqeWw3cm55QVo1Vy90dGlrNmZiRVVzWEZvNmNxNUg4ekRjU3pCeVFkZzZRdy9RY085KzRZMG1zNGxLTThCeEd5QT0=');
+  amazon_connect('supportedMessagingContentTypes', [ 'text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response' ]);
+</script>
     <!-- Chat Widget Above -->
   </body>
 </html>
